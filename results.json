@@ -1,0 +1,90 @@
+[
+  {
+    "hiker": "resting",
+    "way": "lanes",
+    "found_60": 0.027,
+    "found_120": 0.052,
+    "found_240": 0.176,
+    "bound_240": 0.59
+  },
+  {
+    "hiker": "resting",
+    "way": "expanding square",
+    "found_60": 0.131,
+    "found_120": 0.265,
+    "found_240": 0.427,
+    "bound_240": 0.59
+  },
+  {
+    "hiker": "resting",
+    "way": "nearest best cell",
+    "found_60": 0.209,
+    "found_120": 0.311,
+    "found_240": 0.442,
+    "bound_240": 0.59
+  },
+  {
+    "hiker": "resting",
+    "way": "planned ahead",
+    "found_60": 0.28,
+    "found_120": 0.399,
+    "found_240": 0.545,
+    "bound_240": 0.59
+  },
+  {
+    "hiker": "walking",
+    "way": "lanes",
+    "found_60": 0.031,
+    "found_120": 0.058,
+    "found_240": 0.15
+  },
+  {
+    "hiker": "walking",
+    "way": "expanding square",
+    "found_60": 0.109,
+    "found_120": 0.188,
+    "found_240": 0.284
+  },
+  {
+    "hiker": "walking",
+    "way": "nearest best cell",
+    "found_60": 0.161,
+    "found_120": 0.241,
+    "found_240": 0.346
+  },
+  {
+    "hiker": "walking",
+    "way": "planned ahead",
+    "found_60": 0.193,
+    "found_120": 0.285,
+    "found_240": 0.405
+  },
+  {
+    "hiker": "map half wrong",
+    "way": "lanes",
+    "found_60": 0.038,
+    "found_120": 0.078,
+    "found_240": 0.193
+  },
+  {
+    "hiker": "map half wrong",
+    "way": "expanding square",
+    "found_60": 0.095,
+    "found_120": 0.19,
+    "found_240": 0.329
+  },
+  {
+    "hiker": "map half wrong",
+    "way": "nearest best cell",
+    "found_60": 0.133,
+    "found_120": 0.207,
+    "found_240": 0.309
+  },
+  {
+    "hiker": "map half wrong",
+    "way": "planned ahead",
+    "found_60": 0.168,
+    "found_120": 0.253,
+    "found_240": 0.366
+  }
+]
